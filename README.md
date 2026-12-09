@@ -18,7 +18,7 @@
 
 ###
 
-<h1 data-importer="text" align="left">Eae aqui é o Nicolas (lod-z)👋</h1>
+<h2 data-importer="text" align="left">O que estou aprendendo 👾</h2>
 
 ###
 
@@ -33,6 +33,7 @@
 </div>
 
 ###
+<h2 data-importer="text" align="left">Social Links 😀</h2>
 
 <div data-importer="socials" align="left">
   <a href="https://www.linkedin.com/in/nicolas-siqueira-110454425/" target="_blank">
